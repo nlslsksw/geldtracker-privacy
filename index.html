@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geldtracker - Rechtliche Informationen</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        .logo {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .logo h1 {
+            font-size: 2.5em;
+            color: #667eea;
+        }
+        .logo p {
+            color: #666;
+            margin-top: 10px;
+        }
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .link-card {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 12px;
+            text-decoration: none;
+            color: #333;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .link-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .link-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 1.5em;
+        }
+        .link-icon.privacy { background: #3b82f6; }
+        .link-icon.terms { background: #f97316; }
+        .link-icon.impressum { background: #6b7280; }
+        .link-content h3 {
+            font-size: 1.1em;
+            margin-bottom: 4px;
+        }
+        .link-content p {
+            font-size: 0.9em;
+            color: #666;
+        }
+        .language-switcher {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        .language-switcher a {
+            color: #667eea;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .language-switcher a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #999;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <h1>Geldtracker</h1>
+            <p>Deine persoenliche Finanzverwaltung</p>
+        </div>
+
+        <div class="links">
+            <a href="privacy-policy.html" class="link-card">
+                <div class="link-icon privacy">&#128274;</div>
+                <div class="link-content">
+                    <h3>Datenschutzerklaerung</h3>
+                    <p>Wie wir deine Daten schuetzen</p>
+                </div>
+            </a>
+
+            <a href="terms.html" class="link-card">
+                <div class="link-icon terms">&#128196;</div>
+                <div class="link-content">
+                    <h3>Nutzungsbedingungen</h3>
+                    <p>Regeln fuer die App-Nutzung</p>
+                </div>
+            </a>
+
+            <a href="impressum.html" class="link-card">
+                <div class="link-icon impressum">&#8505;</div>
+                <div class="link-content">
+                    <h3>Impressum</h3>
+                    <p>Kontakt und Anbieterinformationen</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="language-switcher">
+            <strong>Sprache / Language:</strong><br>
+            <a href="index.html">Deutsch</a> |
+            <a href="index-en.html">English</a>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 Geldtracker. Alle Rechte vorbehalten.</p>
+        </footer>
+    </div>
+</body>
+</html>
